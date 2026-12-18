@@ -1,16 +1,16 @@
-## Hi there 👋
+# Hey, I'm PistonHarris 💻
 
-<!--
-**PistonHarris/PistonHarris** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Computer engineering student · Haskell
 
-Here are some ideas to get you started:
+> Howdy, I'm a network engineer. Designing APIs. Building things with SQL. Never far from fountain pens. Learning German.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- side projects
+- debugging
+- Linux
+- 🧪 Exploring side projects
+- 📚 Learning Kotlin and OCaml
+- 🌱 Learning Polish and Vietnamese
+- 💬 Ask me about side projects
+- 🔭 Currently building a small CLI tool
+- 🎯 Interested in side projects and debugging
+- Native Portuguese, conversational French
